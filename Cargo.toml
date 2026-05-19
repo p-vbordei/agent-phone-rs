@@ -32,3 +32,8 @@ urlencoding = "2"
 
 [dev-dependencies]
 tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+
+[[example]]
+name = "quickstart"
+path = "examples/quickstart.rs"
