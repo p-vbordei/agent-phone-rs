@@ -1,0 +1,34 @@
+[package]
+name = "agent-phone"
+version = "0.1.0"
+edition = "2021"
+authors = ["Vlad Bordei <bordeivlad@gmail.com>"]
+description = "Minimal sync RPC between two AI agents (Rust port of @p-vbordei/agent-phone). Self-custody keys, Noise-framework handshake, DID-bound WebSocket."
+license = "Apache-2.0"
+repository = "https://github.com/p-vbordei/agent-phone-rs"
+homepage = "https://github.com/p-vbordei/agent-phone-rs"
+documentation = "https://docs.rs/agent-phone"
+readme = "README.md"
+keywords = ["noise", "websocket", "rpc", "did", "agent"]
+categories = ["cryptography", "network-programming", "asynchronous"]
+
+[dependencies]
+ed25519-dalek = { version = "2.1", features = ["rand_core"] }
+rand = "0.8"
+sha2 = "0.10"
+curve25519-dalek = "4.1"
+bs58 = "0.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0", features = ["preserve_order"] }
+serde_jcs = "0.1"
+thiserror = "1.0"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "net", "time", "io-util"] }
+tokio-tungstenite = "0.24"
+futures-util = "0.3"
+url = "2"
+chacha20poly1305 = "0.10"
+blake2 = "0.10"
+urlencoding = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
